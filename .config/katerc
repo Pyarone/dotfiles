@@ -49,7 +49,7 @@ RunPrefix=
 SetEditor=false
 
 [MainWindow]
-3 screens: Height=444
+3 screens: Height=422
 3 screens: Width=672
 
 [filetree]

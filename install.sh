@@ -1,9 +1,10 @@
 #!/bin/bash
 #for cachyos
 
+sudo pacman -Syu --noconfirm
+
 #polychromatic, may need reboot after
-sudo pacman -Sy --needed --noconfirm yay
-yay -S --needed --noconfirm polychromatic
+paru -S --needed --noconfirm polychromatic
 sudo gpasswd -a $USER openrazer
 
 #one line packages
@@ -24,7 +25,7 @@ sudo pacman -S --needed --noconfirm isoimagewriter
 #add the cachyos gaming meta but skip the app package and just get the ones i want
 sudo pacman -S --needed --noconfirm cachyos-gaming-meta
 sudo pacman -S --needed --noconfirm faugus-launcher lutris steam wqy-zenhei
-yay -S --needed --noconfirm an-anime-game-launcher-bin
+paru -S --needed --noconfirm an-anime-game-launcher-bin
 
 #remember to start steam at some point to finish its installation
 

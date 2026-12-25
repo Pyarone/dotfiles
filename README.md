@@ -6,3 +6,5 @@ bash -c 'bash <(curl -sL https://raw.githubusercontent.com/Pyarone/dotfiles/main
 ```
 
 Includes convenient script files in home directory for pushing and pulling.
+
+in bash: dotpush "example commit message"
